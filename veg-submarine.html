@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veg Submarine - Arsh Café</title>
+<link rel="stylesheet" href="style.css">
+<script src="cart.js" defer></script>
+</head>
+<body>
+<header><div class="logo">Arsh Café</div></header>
+<section class="menu-section">
+<h2>Veg Submarine</h2>
+<div class="menu-items">
+  <div class="menu-item">Veg Delight Sub <button class="add-btn" onclick="addToCart('Veg Delight Sub')">Add to Cart</button></div>
+  <div class="menu-item">Cheese Veg Sub <button class="add-btn" onclick="addToCart('Cheese Veg Sub')">Add to Cart</button></div>
+  <div class="menu-item">Paneer Sub <button class="add-btn" onclick="addToCart('Paneer Sub')">Add to Cart</button></div>
+</div>
+</section>
+<button class="cart-btn" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</button>
+<div class="cart-modal" id="cart-modal">
+  <div class="cart-content">
+    <h3>Your Cart</h3>
+    <div class="cart-items" id="cart-items"></div>
+    <button onclick="checkout()" class="checkout-btn">Checkout</button>
+  </div>
+  <button class="close-cart" onclick="toggleCart()">×</button>
+</div>
+</body>
+</html>

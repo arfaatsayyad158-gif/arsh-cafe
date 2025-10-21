@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Non-Veg Pizza - Arsh Café</title>
+<link rel="stylesheet" href="style.css">
+<script src="cart.js" defer></script>
+
+</head>
+<body>
+
+<header>
+  <div class="logo">Arsh Café</div>
+</header>
+
+<section class="menu-section">
+    <h2>Non-Veg Pizza</h2>
+    <div class="menu-items">
+        <div class="menu-item">
+            Chicken Pepperoni
+            <button class="add-btn" onclick="addToCart('Chicken Pepperoni')">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            Barbeque Chicken
+            <button class="add-btn" onclick="addToCart('Barbeque Chicken')">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            Chicken Sausage
+            <button class="add-btn" onclick="addToCart('Chicken Sausage')">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            Non-Veg Supreme
+            <button class="add-btn" onclick="addToCart('Non-Veg Supreme')">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<button class="cart-btn" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</button>
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+        <h3>Your Cart</h3>
+        <div class="cart-items" id="cart-items"></div>
+        <button onclick="checkout()" class="checkout-btn">Checkout</button>
+    </div>
+    <button class="close-cart" onclick="toggleCart()">×</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Arsh Café</title>
+<link rel="stylesheet" href="style.css">
+<script src="cart.js" defer></script>
+
+</head>
+<body>
+
+<header>
+  <div class="logo">Arsh Café</div>
+</header>
+
+<section class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="category-buttons">
+        <a href="veg-pizza.html">Veg Pizza</a>
+        <a href="nonveg-pizza.html">Non-Veg Pizza</a>
+        <a href="veg-burger.html">Veg Burger</a>
+        <a href="nonveg-burger.html">Non-Veg Burger</a>
+        <a href="veg-wrap.html">Veg Wrap</a>
+        <a href="nonveg-wrap.html">Non-Veg Wrap</a>
+        <a href="veg-garlic.html">Veg Garlic Bread</a>
+        <a href="nonveg-garlic.html">Non-Veg Garlic Bread</a>
+        <a href="stuff-garlic.html">Stuff Garlic Bread</a>
+        <a href="fish-chips.html">Fish & Chips</a>
+        <a href="veg-submarine.html">Veg Submarine</a>
+        <a href="nonveg-submarine.html">Non-Veg Submarine</a>
+        <a href="veg-pasta.html">Veg Pasta</a>
+        <a href="nonveg-pasta.html">Non-Veg Pasta</a>
+        <a href="appetizers.html">Appetizers</a>
+        <a href="dessert.html">Dessert</a>
+        <a href="waffles.html">Waffles</a>
+    </div>
+</section>
+
+<button class="cart-btn" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</button>
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+        <h3>Your Cart</h3>
+        <div class="cart-items" id="cart-items"></div>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+    <button class="close-cart" onclick="toggleCart()">×</button>
+</div>
+
+</body>
+</html>

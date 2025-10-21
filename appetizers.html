@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appetizers - Arsh Café</title>
+<link rel="stylesheet" href="style.css">
+<script src="cart.js" defer></script>
+
+</head>
+<body>
+<header><div class="logo">Arsh Café</div></header>
+<section class="menu-section">
+<h2>Appetizers</h2>
+<div class="menu-items">
+  <div class="menu-item">French Fries <button class="add-btn" onclick="addToCart('French Fries')">Add to Cart</button></div>
+  <div class="menu-item">Onion Rings <button class="add-btn" onclick="addToCart('Onion Rings')">Add to Cart</button></div>
+  <div class="menu-item">Veg Nuggets <button class="add-btn" onclick="addToCart('Veg Nuggets')">Add to Cart</button></div>
+</div>
+</section>
+<button class="cart-btn" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</button>
+<div class="cart-modal" id="cart-modal">
+  <div class="cart-content">
+    <h3>Your Cart</h3>
+    <div class="cart-items" id="cart-items"></div>
+    <button onclick="checkout()" class="checkout-btn">Checkout</button>
+  </div>
+  <button class="close-cart" onclick="toggleCart()">×</button>
+</div>
+</body>
+</html>

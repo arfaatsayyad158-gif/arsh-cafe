@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservation - Arsh Café</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+   emailjs.init("YOUR_EMAILJS_USER_ID"); // Replace with your EmailJS user ID
+})();
+function sendReservation(e){
+    e.preventDefault();
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const date = document.getElementById("date").value;
+    const time = document.getElementById("time").value;
+    const guests = document.getElementById("guests").value;
+    const message = document.getElementById("message").value;
+
+    emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+        name, email, phone, date, time, guests, message
+    }).then(
+        () => { alert("Reservation sent successfully!"); document.getElementById("reservation-form").reset(); },
+        (err) => { alert("Error sending reservation: " + JSON.stringify(err)); }
+    );
+}
+</script>
+</head>
+<body>
+<header><div class="logo">Arsh Café</div></header>
+
+<section class="reservation-section">
+<h2>Reserve Your Table</h2>
+<form id="reservation-form" onsubmit="sendReservation(event)">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" required>
+
+    <label for="date">Date:</label>
+    <input type="date" id="date" required>
+
+    <label for="time">Time:</label>
+    <input type="time" id="time" required>
+
+    <label for="guests">Number of Guests:</label>
+    <input type="number" id="guests" required min="1">
+
+    <label for="message">Additional Notes:</label>
+    <textarea id="message" placeholder="Any special requests?"></textarea>
+
+    <button type="submit">Reserve Table</button>
+</form>
+</section>
+</body>
+</html>
